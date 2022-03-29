@@ -14,7 +14,7 @@ L'atelier a eu lieu exclusivement en présentiel, le 24 mars 2022, dans nos loca
 
 
 [//]: # (This is a comment.)
-La présentation du contexte et de l'objectif de cet atelier se trouvent dans le dossier [docs](https://github.com/datacraft-paris/2203-KEAKR-RecommenderSystems/blob/main/docs/Presentation.pdf) de ce dépôt. Nous vous invitons à la consulter avant de prendre les différents notebooks.
+La présentation du contexte et de l'objectif de cet atelier se trouvent dans le dossier [docs](https://github.com/datacraft-paris/2203-KEAKR-RecommenderSystems/blob/main/docs/Presentation.pdf) de ce dépôt. Nous vous invitons à la consulter avant de prendre en main les différents notebooks.
 
 Keakr possède également un compte [GitHub](https://github.com/keakr-sas).  
 
