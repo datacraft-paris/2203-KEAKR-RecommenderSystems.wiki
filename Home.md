@@ -1,6 +1,3 @@
-Welcome to the 2203-KEAKR-RecommenderSystems wiki!
-
-
 <p align="center">
 <img width="250" alt="Keakr" src="https://github.com/datacraft-paris/Illustration/blob/master/logos/Keakr_logo.png">
 </p>
@@ -19,7 +16,7 @@ L'atelier a eu lieu exclusivement en présentiel, le 24 mars 2022, dans nos loca
 [//]: # (This is a comment.)
 Le contexte de cet atelier est présenté dans le dossier docs
 
-/* Nous vous invitons également à consulter le [compte GitHub d'Axel](https://github.com/EatZeBaby). */
+<!--- Nous vous invitons également à consulter le [compte GitHub d'Axel](https://github.com/EatZeBaby). --->
 
 ---
 
