@@ -2,7 +2,7 @@
 <img width="250" alt="Keakr" src="https://github.com/datacraft-paris/Illustration/blob/master/logos/Keakr_logo.png">
 </p>
 
-# Systèmes de recommandation basé sur les données Keakr
+# Systèmes de recommandation basé sur les données Keakr, constituée de Simon Oualid, Moustaifa
 Cet atelier a été animé par l'équipe de Keakr.  
 L'atelier a eu lieu exclusivement en présentiel, le 24 mars 2022, dans nos locaux à Paris,
 <p align="center"> Sorbonne Center for Artificial Intelligence (SCAI) </p>
